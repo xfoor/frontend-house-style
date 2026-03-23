@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend House Style"
+  short_description: "Local frontend taste plus browser verification"
+  default_prompt: "Use $frontend-house-style with $frontend-skill to implement or polish this frontend and verify it in a real browser."
